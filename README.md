@@ -1,7 +1,6 @@
 # hitl-approval-gate
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-hitl-approval-gate)](https://pypi.org/project/trysac-hitl-approval-gate/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-hitl-approval-gate)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u025-hitl-approval-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u025-hitl-approval-gate/actions/workflows/ci.yml)
 
 Human approval gate for agent actions with side effects: payload-bound requests, expiry, single use, no self-approval and a hash-chained audit log.
@@ -14,10 +13,12 @@ Unlike HumanLayer, which is a hosted service, this is a zero-dependency library 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-hitl-approval-gate
+pip install "git+https://github.com/Trysac/u025-hitl-approval-gate"
 # or
-uv add trysac-hitl-approval-gate
+uv add "git+https://github.com/Trysac/u025-hitl-approval-gate"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
